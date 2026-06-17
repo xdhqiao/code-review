@@ -1,0 +1,5 @@
+# Optional precision upgrade.
+# The extractor works with only the Python standard library. Install these when
+# you want AST-grade parsing for C/C++/Java/JavaScript/Go/HTML/CSS as well.
+tree-sitter==0.25.2
+tree-sitter-language-pack==1.8.1
